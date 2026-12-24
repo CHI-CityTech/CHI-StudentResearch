@@ -81,6 +81,10 @@ This repository supports CHI student research proposals, current-semester operat
 - [assets](assets): shared media and related support materials.
 - [minutes-reports](minutes-reports): meeting records, reports, and related documentation.
 
+## Spring 2027 Opportunities
+
+- [Spring 2027 Research Opportunities](Proposals/Current/2027_Spring/README.md): the student-facing index of proposed Spring 2027 directions, including CHI Public Research Directory, the CHI Student Research Chat Interface, and an agentic repository-review workflow.
+
 ## Proposal and Operations Lifecycle
 
 - [Proposals/Current](Proposals/Current): active or recently active proposal cycles.
