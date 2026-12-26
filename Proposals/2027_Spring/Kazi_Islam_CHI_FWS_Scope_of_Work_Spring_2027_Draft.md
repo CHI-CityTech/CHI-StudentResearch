@@ -30,7 +30,7 @@ Kazi could also test whether the workflow can prepare selected corrections as a 
 
 ### 2.3 Publish verified project records
 
-The Public Research Directory is one proposed service within the public-facing component of CHI’s Integrated Digital System (CHIIDS). Each participating project would have its own page on the CHI website. Several repositories may support one project, and a shared resource may appear on several pages. For the proposed directory structure, access routes, and Self-Aware Room example, see the companion [<u>CHI Public Research Directory: Initial Design Proposal</u>](../../../Potential%20Projects/CHI%20Public%20Research%20Directory/Initial_Design_Proposal.md).
+The Public Research Directory is one proposed service within the public-facing component of CHI’s Integrated Digital System (CHIIDS). Each participating project would have its own page on the CHI website. Several repositories may support one project, and a shared resource may appear on several pages. For the proposed directory structure, access routes, and Self-Aware Room example, see the companion [CHI Public Research Directory: Initial Design Proposal](../../Potential%20Projects/CHI%20Public%20Research%20Directory/Initial_Design_Proposal.md).
 
 Kazi could pilot publication with one CHI team using its current project records. The team would identify sources for its description, credits, student opportunities, and shareable artifacts. An agent could draft the public record and flag conflicting information. Once the project lead approves release, the workflow would update the public page and directory entry. The student chat interface could reuse those fields. The team could incorporate corrections from Section 2.2 as they become available.
 

@@ -1,29 +1,32 @@
 # StudentResearch
 
-## Current Semester: Summer 2026
+## Current Semester: Spring 2027
 
-Summer 2026 is a coordinated CHI build, test, and documentation phase centered on LG-038 as an evolving blended research environment. The current cohort is working toward a basic operational room system by the end of July, with August reserved for experimentation, iteration, and extension across physical, virtual, semantic, and media workstreams.
+Spring 2027 is the active student opportunity and proposal cycle. The semester index distinguishes opportunities open for discussion from student assignments agreed with a mentor.
 
-The current summer effort includes triptych/scenic structure development, projection testing, immersive and distributed audio deployment, Unity-based digital twin work, semantic and AI/LLM experimentation, documentation/media production, and related creative/research contributions.
+[Spring 2027 Research Opportunities](Proposals/2027_Spring/README.md)
+
+### Summer 2026 Historical Context
+
+Summer 2026 was a coordinated CHI build, test, and documentation phase centered on LG-038 as an evolving blended research environment. Its work included triptych/scenic structure development, projection testing, immersive and distributed audio deployment, Unity-based digital twin work, semantic and AI/LLM experimentation, documentation/media production, and related creative/research contributions.
 
 ### Summer 2026 Links
 
 - Read first: begin with the [Student Onboarding Wiki](https://github.com/CHI-CityTech/StudentResearch/wiki/CHI%E2%80%90Researcher-Onboarding.md), then review the [Summer 2026 Operations SoW](Operations/chi_summer_2026_project_activity_so_w.md), then consult the [Summer 2026 Launch Tasks](Operations/chi_summer_2026_launch_tasks.md) and [Summer 2026 Task Matrix](Operations/chi_summer_2026_task_matrix.md).
-
 - [Student Onboarding Wiki](https://github.com/CHI-CityTech/StudentResearch/wiki/CHI%E2%80%90Researcher-Onboarding.md): onboarding instructions, access requirements, and starting steps for CHI researchers.
-- [Current Operations Folder](Operations): the main folder for active Summer 2026 operational documents and live semester planning materials.
+- [Operations Folder](Operations): semester execution documents and live coordination materials.
 - [Summer 2026 Operations SoW](Operations/chi_summer_2026_project_activity_so_w.md): the main conceptual and operational framing document for the Summer 2026 cohort.
 - [Summer 2026 Launch Tasks](Operations/chi_summer_2026_launch_tasks.md): the opening task list for the cohort, including immediate setup and coordination work.
 - [Summer 2026 Task Matrix](Operations/chi_summer_2026_task_matrix.md): the working assignment grid linking people, workstreams, and deliverables.
-- [Summer 2026 Semester README](Proposals/Current/2026_Summer/README.md): the semester-level proposal index for current Summer 2026 student proposal materials.
+- [Summer 2026 Semester README](Proposals/Archive/2026_Summer/README.md): the archived semester-level proposal index and student records.
 - [Summer 2026 Timesheet Submission Instructions](Operations/timesheet_submission_instructions_summer_2026.md): step-by-step guide for weekly timesheet issue submission and board movement.
 - [TimeSheets Project Board (CHI-CityTech Project 67)](https://github.com/orgs/CHI-CityTech/projects/67): centralized weekly time reporting board for Summer 2026.
 - [CHIIDS Integration Workflow (Summer 2026)](Operations/chiids_integration_workflow_summer_2026.md): operating model for deploying validated operational records into CHIIDS.
 - [CHIIDS Handoff Spec: Inventory + Publications](Operations/chiids_handoff_spec_inventory_publications_summer_2026.md): field-level handoff and reconciliation protocol for CHIIDS and CUNY Academic Works candidate tracking.
 
-The immediate milestone is a basic playable baseline system in place by July 31, 2026.
+The Summer 2026 milestone was a basic playable baseline system by July 31, 2026.
 
-### Program Relationship Notes
+### Summer 2026 Program Relationship Notes
 
 - BRPS (Blended Reality Performance System) is treated as a CHI meta-program layer (via the [META BRPS repository](https://github.com/CHI-CityTech/META-Blended-Reality-Performance-System), not as a single standalone implementation project.
 - SAR (Self-Aware Room) is the primary deliverable we are developing, and this connects directly to most researcher's activities). Specifics of the project can be found at the [SAR repository](https://github.com/CHI-CityTech/Self-Aware-Room).  
@@ -83,23 +86,23 @@ This repository supports CHI student research proposals, current-semester operat
 
 ## Spring 2027 Opportunities
 
-- [Spring 2027 Research Opportunities](Proposals/Current/2027_Spring/README.md): the student-facing index of proposed Spring 2027 directions, including CHI Public Research Directory, the CHI Student Research Chat Interface, and an agentic repository-review workflow.
+- [Spring 2027 Research Opportunities](Proposals/2027_Spring/README.md): the student-facing index of proposed Spring 2027 directions, including CHI Public Research Directory, the CHI Student Research Chat Interface, an agentic repository-review workflow, and SAR activities for CET/CST students.
 
 ## Proposal and Operations Lifecycle
 
-- [Proposals/Current](Proposals/Current): active or recently active proposal cycles.
+- [Active semester proposals](Proposals/2027_Spring): the current semester's opportunities and agreed student proposals.
 - [Proposals/Archive](Proposals/Archive): historical proposal cycles retained for continuity.
 - [Operations](Operations): current live semester operations documents.
 - [Operations/Archive](Operations/Archive): prior-semester or obsolete operations materials.
 
 ## Reference Links
 
-- [Proposals (Current)](Proposals/Current)
+- [Active semester proposals](Proposals/2027_Spring)
 - [Proposals (Archive)](Proposals/Archive)
 - [Current Operations](Operations)
 - [CHI GitHub Organizational Framework](Governance/chi_github_organizational_framework.md)
 
 ## Semester README Convention
 
-Each semester directory under [Proposals/Current](Proposals/Current) and [Proposals/Archive](Proposals/Archive) should include a local README that lists scope, status, and links to relevant operational documents.
+The active semester directory at the root of [Proposals](Proposals) and each archived semester directory under [Proposals/Archive](Proposals/Archive) should include a local README listing scope, lifecycle status, and links to relevant operational documents. When a semester closes, move its directory to the archive; a continuing project receives a new SoW in the next semester that links back to prior work.
 

@@ -1,6 +1,6 @@
 # Proposals - Summer 2026
 
-This directory contains Summer 2026 student proposal materials.
+This archived directory contains Summer 2026 student proposal materials.
 
 Last updated: 2026-07-08
 
