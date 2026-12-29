@@ -2,6 +2,10 @@
 
 Students can explore an opportunity below, discuss its scope and fit with the identified mentor or faculty contact, or propose a related direction of their own. The entries in this index are opportunities available for discussion, not agreed student assignments. A direction becomes an assignment only after a student and mentor agree on scope and a proposal or statement of work (SoW) is placed under this semester.
 
+## Semester-Wide Proposal
+
+The [CHI Research and Production Opportunities proposal](CHI_Research_and_Production_Opportunities_Spring_2027.md) describes the broader Spring 2027 project ecosystem, competency areas, and participation pathways. It is a working proposal, not a set of agreed student assignments.
+
 ## Opportunities
 
 | Opportunity | Current status | Brief or proposal |
