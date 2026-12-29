@@ -104,7 +104,7 @@ BABS is a defined subset/component within the SAR workstream, focused on interac
 
 Opportunities include 3D modeling, photogrammetry, spatial data processing, architectural representation, game engines, real-time visualization, immersive experiences, historical interpretation, documentation, interfaces, and educational games. Accurate representation of the existing archaeological site must remain distinguishable from speculative or interpretive historical reconstructions.
 
-See the [META-UNESCO repository](https://github.com/CHI-CityTech/META-UNESCO) for the umbrella initiative. A clearly identified public document for the Valley of the Temples digital-twin sub-project remains to be located.
+See the [META-UNESCO repository](https://github.com/CHI-CityTech/META-UNESCO) for the umbrella initiative. The [Agrigento BBS proposal infographic](https://www.dropbox.com/scl/fi/rsjb18eb7wyfsnhwiaz6b/Agrigento-BBS-Proposal-Infographic.png?rlkey=cm7rdfn3y5ucz7vu2o1mg136s&dl=0) provides supplementary visual context. A clearly identified public document for the Valley of the Temples digital-twin sub-project remains to be located.
 
 ### 4.7 AVMI / GVSC10
 
