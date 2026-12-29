@@ -78,7 +78,7 @@ The anticipated presentation of the first duet in a scenes workshop at Montclair
 
 Opportunities include projection and digital scenography, immersive audiovisual environments, surtitles, animation, synchronization with musical and dramatic events, music technology, spatial audio, show control, recording, and post-production. Investigations may subsequently extend to the larger project.
 
-David Smith's [Magic Flute 2003 page](https://sites.google.com/view/drdavidbsmith/virtual-orchestra/magic-flute-2003) is an earlier production reference, not documentation for the Spring 2027 workshop. A current Magic Flute project repository or production document has not yet been identified.
+The [Zf2 repository](https://github.com/davidbrucesmith/Zf2) is David Smith's current working source for sequel development, containing composition materials, research protocols, and transformation tooling, including ZF1 source-corpus analysis and ZF2 transformation mapping. It is not a CHI-owned Flute 2 repository; a dedicated CHI repository may be created after the materials are better organized. The Zf2 link is sufficient for this working proposal. David Smith's [Magic Flute 2003 page](https://sites.google.com/view/drdavidbsmith/virtual-orchestra/magic-flute-2003) is an earlier production reference, not documentation for the Spring 2027 workshop. A workshop-specific production document has not yet been identified.
 
 ### 4.4 BSP Fictive Universe
 
