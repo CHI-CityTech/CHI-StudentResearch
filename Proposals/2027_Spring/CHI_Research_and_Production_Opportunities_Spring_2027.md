@@ -100,11 +100,11 @@ BABS is a defined subset/component within the SAR workstream, focused on interac
 
 ### 4.6 UNESCO / Il Risveglio — Valley of the Temples Digital Twin
 
-*Creation of a highly accurate digital twin of the Valley of the Temples in Agrigento, Sicily, supporting study, experience, interpretation, and representation of cultural heritage.*
+*Development and deployment in SAR of a digital twin of the Valley of the Temples in Agrigento, supporting viewpoint, historical-time, and speculative-environment experiments for English-language development of Il Risveglio degli Dei.*
 
-Opportunities include 3D modeling, photogrammetry, spatial data processing, architectural representation, game engines, real-time visualization, immersive experiences, historical interpretation, documentation, interfaces, and educational games. Accurate representation of the existing archaeological site must remain distinguishable from speculative or interpretive historical reconstructions.
+Opportunities include 3D modeling, photogrammetry, spatial data processing, architectural representation, game engines, real-time visualization, immersive experiences, historical interpretation, documentation, interfaces, and educational games. Present-day documentation, historically informed reconstruction, and artistic invention must remain distinguishable, with sources and uncertainties recorded.
 
-See the [META-UNESCO repository](https://github.com/CHI-CityTech/META-UNESCO) for the umbrella initiative. The [Agrigento BBS proposal infographic](https://www.dropbox.com/scl/fi/rsjb18eb7wyfsnhwiaz6b/Agrigento-BBS-Proposal-Infographic.png?rlkey=cm7rdfn3y5ucz7vu2o1mg136s&dl=0) provides supplementary visual context. A clearly identified public document for the Valley of the Temples digital-twin sub-project remains to be located.
+See the [META-UNESCO repository](https://github.com/CHI-CityTech/META-UNESCO) for the umbrella initiative. A [working document on developing Il Risveglio degli Dei for English-language performance](https://www.dropbox.com/scl/fi/mijx6jj7fi9115626ajei/Il_Risveglio_English_Language_Working_Document.pdf?rlkey=m9apb96qkygnotatqgastgowm&dl=0), prepared by David B. Smith for discussion with Marco Savatteri on October 13, 2026, describes the digital-twin and SAR experimentation workstream; it is a proposal for discussion, not a finalized production scope. The [Agrigento BBS proposal infographic](https://www.dropbox.com/scl/fi/rsjb18eb7wyfsnhwiaz6b/Agrigento-BBS-Proposal-Infographic.png?rlkey=cm7rdfn3y5ucz7vu2o1mg136s&dl=0) provides supplementary visual context.
 
 ### 4.7 AVMI / GVSC10
 
